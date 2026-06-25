@@ -26,4 +26,27 @@
   .container-max {
     @apply mx-auto w-full max-w-6xl;
   }
+
+  /* Flip card 3D (galleria) */
+  .flip-perspective {
+    perspective: 1000px;
+  }
+
+  .flip-inner {
+    transform-style: preserve-3d;
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .flip-inner.is-flipped {
+    transform: rotateY(180deg);
+  }
+
+  .flip-face {
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+  }
+
+  .flip-back {
+    transform: rotateY(180deg);
+  }
 }
