@@ -51,5 +51,5 @@ export const galleryItems: GalleryItem[] = [
   { id: "n9", title: "Linee minimal", category: "Minimal", image: ux("1604654894610-df63bc536371"), description: "Linee sottili e geometrie essenziali: il minimalismo che fa la differenza." },
   { id: "n10", title: "French invertito", category: "French", image: ux("1632345031435-8727f6897d53"), description: "Una rivisitazione moderna del french con la lunetta in evidenza." },
   { id: "n11", title: "Glitter gel", category: "Gel", image: ux("1598440947619-2c35fc9aa908"), description: "Gel arricchito di glitter per un effetto scintillante e luminoso." },
-  { id: "n12", title: "Micro nail art", category: "Nail Art", image: ux("1625948515291-69613efd103f"), description: "Dettagli minuscoli e curatissimi per una nail art tutta da scoprire." },
+  { id: "n12", title: "Micro nail art", category: "Nail Art", image: "/images/micro-nail-art.png", description: "Dettagli minuscoli e curatissimi per una nail art tutta da scoprire." },
 ];
